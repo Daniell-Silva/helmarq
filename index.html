@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="HEL​MARQ — produtos, acessórios e equipamentos para estética automotiva." />
+  <title>HELMARQ | Performance em cada detalhe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="container utility-grid">
+      <span>⌁ &nbsp; Envio rápido para todo o Brasil</span>
+      <span>♢ &nbsp; Compra 100% segura</span>
+      <span>▣ &nbsp; Até 12x sem juros</span>
+      <span>◌ &nbsp; Atendimento especializado</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="brand" href="#top" aria-label="HELMARQ início">
+        <img src="upload/Logo-principal.jpg" alt="HELMARQ" />
+      </a>
+      <form class="search" role="search">
+        <input type="search" placeholder="Buscar produtos, marcas e mais..." aria-label="Buscar" />
+        <button aria-label="Pesquisar">⌕</button>
+      </form>
+      <a class="reseller-button" href="#quem-somos">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a12 12 0 0 0-10.3 18.2L4 28l7-1.7A12 12 0 1 0 16 3Zm0 21.8a9.7 9.7 0 0 1-4.9-1.3l-.4-.2-4.1 1 1.1-4-.3-.4A9.8 9.8 0 1 1 16 24.8Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-1.8-.9-3-1.7-4-3.8-.3-.5.3-.5.9-1.7.1-.2.1-.4 0-.6l-.9-2.2c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.2.9 3 .9 4.1.8.7-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.2-.1-.4-.2-.7-.3Z"/></svg>
+        <span>Seja um revendedor<small>Condições especiais</small></span>
+      </a>
+      <div class="header-actions">
+        <a href="#">♙ <span>Minha conta<small>Entrar ou cadastrar</small></span></a>
+        <a class="cart-link" href="#cart">♧ <span>Meu carrinho<small><b id="cart-count">0</b> item(ns)</small></span></a>
+      </div>
+    </div>
+    <nav class="main-nav container" aria-label="Categorias principais">
+      <button class="menu-toggle" aria-expanded="false">☰ <span>Menu</span></button>
+      <div class="nav-links">
+        <a href="#categorias">Marcas</a><a href="#categorias">Lavagem</a><a href="#categorias">Polimento</a>
+        <a href="#categorias">Proteção</a><a href="#categorias">Interior</a><a href="#categorias">Acessórios</a>
+        <a href="#categorias">Equipamentos</a><a class="sale" href="#ofertas">Ofertas</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">LINHA PROFISSIONAL</span>
+        <h1>Performance<br />em cada detalhe</h1>
+        <p>Produtos e equipamentos para elevar o cuidado automotivo.</p>
+        <a class="button button-orange" href="#ofertas">Explorar produtos <span>→</span></a>
+        <div class="slider-dots" aria-label="Slides"><i class="active"></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="hero-image" role="img" aria-label="Carro preto em processo de detalhamento"></div>
+    </section>
+
+    <section class="category-cards container" id="categorias">
+      <a class="category-card" href="#ofertas"><div class="category-image wash"></div><strong>Lavagem</strong><span>→</span></a>
+      <a class="category-card" href="#ofertas"><div class="category-image polish"></div><strong>Polimento</strong><span>→</span></a>
+      <a class="category-card" href="#ofertas"><div class="category-image protect"></div><strong>Proteção</strong><span>→</span></a>
+      <a class="category-card" href="#ofertas"><div class="category-image interior"></div><strong>Interior</strong><span>→</span></a>
+      <a class="category-card" href="#ofertas"><div class="category-image microfiber"></div><strong>Microfibras</strong><span>→</span></a>
+      <a class="category-card" href="#ofertas"><div class="category-image tools"></div><strong>Equipamentos</strong><span>→</span></a>
+    </section>
+
+    <section class="promo-banner-grid container" aria-label="Soluções HELMARQ">
+      <article class="promo-banner promo-banner-main">
+        <div class="promo-banner-content">
+          <h2>Tecnologia para cuidar.<br />Performance para impressionar.</h2>
+          <p>Produtos profissionais para cada etapa do detalhamento automotivo.</p>
+          <a class="button button-orange" href="#ofertas">Comprar agora <span>→</span></a>
+        </div>
+        <div class="promo-dots" aria-hidden="true"><i class="active"></i><i></i><i></i></div>
+      </article>
+      <article class="promo-banner promo-banner-kit">
+        <div class="promo-banner-content">
+          <h3>Kits para<br />começar</h3>
+          <p>Tudo que você precisa em um só kit.</p>
+          <a href="#ofertas">Ver kits <span>→</span></a>
+        </div>
+      </article>
+      <article class="promo-banner promo-banner-equipment">
+        <div class="promo-banner-content">
+          <h3>Equipamentos<br />profissionais</h3>
+          <p>Desempenho, precisão e durabilidade.</p>
+          <a href="#ofertas">Ver equipamentos <span>→</span></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="products-section container" id="ofertas">
+      <div class="section-heading"><div><span class="eyebrow dark">SELEÇÃO HELMARQ</span><h2>Destaques HELMARQ</h2></div><a href="#">Ver todos <span>→</span></a></div>
+      <div class="product-grid">
+        <article class="product-card" data-product="V-Mol Vonixx 500ml"><button class="heart" aria-label="Favoritar">♡</button><div class="product-image shampoo"></div><h3>V-Mol Vonixx Shampoo Alcalino Pré-Lavagem Desincrustante 500ml</h3><div class="rating">★★★★★ <small>(256)</small></div><div class="price">R$ 19,99</div><small class="installment">ou 3x de R$ 6,66 sem juros</small><button class="buy-button">Comprar</button></article>
+        <article class="product-card" data-product="V-Floc Vonixx 500ml"><button class="heart" aria-label="Favoritar">♡</button><div class="product-image wax"></div><h3>Shampoo Automotivo V-Floc Vonixx 500ml Concentrado</h3><div class="rating">★★★★★ <small>(192)</small></div><div class="price">R$ 27,90</div><small class="installment">ou 3x de R$ 9,30</small><button class="buy-button">Comprar</button></article>
+        <article class="product-card" data-product="Restaurador de Pneus"><span class="discount">-10%</span><button class="heart" aria-label="Favoritar">♡</button><div class="product-image tire"></div><h3>Restaurador de Pneus Gel 500ml</h3><div class="rating">★★★★★ <small>(178)</small></div><div class="price">R$ 34,90</div><small class="installment">12x de R$ 2,91</small><button class="buy-button">Comprar</button></article>
+        <article class="product-card" data-product="Limpador Interno Multiuso"><button class="heart" aria-label="Favoritar">♡</button><div class="product-image interior-clean"></div><h3>Limpador Interno Multiuso 500ml</h3><div class="rating">★★★★★ <small>(145)</small></div><div class="price">R$ 29,90</div><small class="installment">12x de R$ 2,49</small><button class="buy-button">Comprar</button></article>
+        <article class="product-card" data-product="Kit Microfibra Premium"><span class="discount">-10%</span><button class="heart" aria-label="Favoritar">♡</button><div class="product-image towels"></div><h3>Kit Microfibra Premium 5 Peças 320GSM</h3><div class="rating">★★★★★ <small>(98)</small></div><div class="price">R$ 59,90</div><small class="installment">12x de R$ 4,99</small><button class="buy-button">Comprar</button></article>
+        <article class="product-card" data-product="Politriz Roto Orbital"><button class="heart" aria-label="Favoritar">♡</button><div class="product-image polisher"></div><h3>Politriz Roto Orbital Dual Action 15mm</h3><div class="rating">★★★★★ <small>(73)</small></div><div class="price">R$ 899,00</div><small class="installment">12x de R$ 74,92</small><button class="buy-button">Comprar</button></article>
+        <article class="product-card" data-product="Quick Detailer"><span class="discount">-12%</span><button class="heart" aria-label="Favoritar">♡</button><div class="product-image quick-detailer"></div><h3>Quick Detailer Brilho Rápido 500ml</h3><div class="rating">★★★★★ <small>(121)</small></div><div class="price">R$ 39,90</div><small class="installment">12x de R$ 3,32</small><button class="buy-button">Comprar</button></article>
+        <article class="product-card" data-product="Descontaminante Ferroso"><button class="heart" aria-label="Favoritar">♡</button><div class="product-image iron-remover"></div><h3>Descontaminante Ferroso 500ml</h3><div class="rating">★★★★★ <small>(87)</small></div><div class="price">R$ 59,90</div><small class="installment">12x de R$ 4,99</small><button class="buy-button">Comprar</button></article>
+        <article class="product-card" data-product="Kit Pincéis Detailing"><span class="discount">-8%</span><button class="heart" aria-label="Favoritar">♡</button><div class="product-image detailing-brushes"></div><h3>Kit 3 Pincéis Detailing Premium</h3><div class="rating">★★★★★ <small>(64)</small></div><div class="price">R$ 49,90</div><small class="installment">12x de R$ 4,16</small><button class="buy-button">Comprar</button></article>
+        <article class="product-card" data-product="Kit Pincéis Detailing"><span class="discount">-8%</span><button class="heart" aria-label="Favoritar">♡</button><div class="product-image detailing-brushes"></div><h3>Kit 3 Pincéis Detailing Premium</h3><div class="rating">★★★★★ <small>(64)</small></div><div class="price">R$ 49,90</div><small class="installment">12x de R$ 4,16</small><button class="buy-button">Comprar</button></article>
+      </div>
+    </section>
+
+    <section class="professional-banner container" aria-label="Linha profissional HELMARQ">
+      <div class="professional-banner-image" role="img" aria-label="Profissional realizando polimento automotivo"></div>
+      <div class="professional-banner-copy">
+        <span class="eyebrow">LINHA PROFISSIONAL</span>
+        <h2>Seu melhor resultado<br />começa aqui</h2>
+        <p>Linha profissional HELMARQ para quem exige o máximo em cada detalhe.</p>
+        <a class="button button-orange" href="#categorias">Ver linha profissional <span>→</span></a>
+      </div>
+      <div class="professional-banner-brand" aria-hidden="true"><span>H</span></div>
+    </section>
+
+    <section class="products-section container compact">
+      <div class="section-heading"><div><span class="eyebrow dark">NOVIDADES</span><h2>Novidades</h2></div><a href="#">Ver todos <span>→</span></a></div>
+      <div class="compact-grid">
+        <article class="mini-product"><div class="mini-image detailer"></div><div><h3>Quick Detailer Brilho Rápido 500ml</h3><div class="rating">★★★★★</div><strong>R$ 39,90</strong></div></article>
+        <article class="mini-product"><div class="mini-image iron"></div><div><h3>Descontaminante Ferroso 500ml</h3><div class="rating">★★★★★</div><strong>R$ 59,90</strong></div></article>
+        <article class="mini-product"><div class="mini-image brushes"></div><div><h3>Kit 3 Pincéis Detailing Premium</h3><div class="rating">★★★★★</div><strong>R$ 49,90</strong></div></article>
+        <article class="mini-product"><div class="mini-image clay"></div><div><h3>Kit Clay Bar Média + Lubrificante</h3><div class="rating">★★★★★</div><strong>R$ 69,90</strong></div></article>
+        <article class="mini-product"><div class="mini-image neutral-shampoo"></div><div><h3>Shampoo Neutro Concentrado 1L</h3><div class="rating">★★★★★</div><strong>R$ 49,90</strong></div></article>
+        <article class="mini-product"><div class="mini-image carnauba-wax"></div><div><h3>Cera de Carnaúba Premium 200g</h3><div class="rating">★★★★★</div><strong>R$ 89,90</strong></div></article>
+        <article class="mini-product"><div class="mini-image tire-gel"></div><div><h3>Restaurador de Pneus Gel 500ml</h3><div class="rating">★★★★★</div><strong>R$ 34,90</strong></div></article>
+        <article class="mini-product"><div class="mini-image interior-product"></div><div><h3>Limpador Interno Multiuso 500ml</h3><div class="rating">★★★★★</div><strong>R$ 29,90</strong></div></article>
+      </div>
+    </section>
+
+    <section class="trust-band"><div class="container trust-grid"><div><b>⌁</b><span><strong>Envio nacional</strong><small>Entregamos para todo o Brasil</small></span></div><div><b>♢</b><span><strong>Pagamento protegido</strong><small>Seus dados sempre seguros</small></span></div><div><b>◌</b><span><strong>Suporte especializado</strong><small>Atendimento técnico de verdade</small></span></div><div><b>✓</b><span><strong>Compra garantida</strong><small>Satisfação garantida</small></span></div></div></section>
+
+    <section class="editorial container"><div class="editorial-image"></div><div class="editorial-copy"><span class="eyebrow">MÉTODO HELMARQ</span><h2>Resultado profissional começa com a escolha certa</h2><p>As melhores marcas, produtos e equipamentos para entregar acabamento impecável, proteção e brilho duradouro.</p><a class="button button-orange" href="#categorias">Conheça nossas soluções <span>→</span></a></div></section>
+
+    <section class="about-section container" id="quem-somos">
+      <div class="about-copy">
+        <span class="eyebrow">QUEM SOMOS</span>
+        <h2>Estrutura para entregar confiança em cada pedido</h2>
+        <p>A HELMARQ nasceu para aproximar profissionais e apaixonados por estética automotiva das melhores soluções do mercado.</p>
+        <p>Nosso estoque é preparado para oferecer variedade, agilidade no envio e produtos selecionados com padrão profissional.</p>
+        <div class="about-numbers">
+          <div><strong>Envio ágil</strong><small>Pedidos preparados com cuidado</small></div>
+          <div><strong>Curadoria técnica</strong><small>Produtos escolhidos por especialistas</small></div>
+        </div>
+        <a class="button button-orange" href="#categorias">Conheça a HELMARQ <span>→</span></a>
+      </div>
+      <div class="about-gallery">
+        <div class="about-photo about-photo-main" role="img" aria-label="Corredores do estoque HELMARQ"></div>
+        <div class="about-photo about-photo-detail" role="img" aria-label="Produtos organizados no estoque"></div>
+      </div>
+    </section>
+
+    <section class="newsletter container"><div><span>✉</span><div><strong>Receba ofertas exclusivas e novidades HELMARQ</strong><small>Cadastre-se e ganhe 5% de desconto na primeira compra.</small></div></div><form><input type="email" placeholder="Seu melhor e-mail" aria-label="Seu melhor e-mail" /><button class="button button-orange">Cadastrar</button></form></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><img src="upload/Logo-principal.jpg" alt="HELMARQ" /><p>Tecnologia para cuidar.<br />Performance para impressionar.</p><div class="social">◎　◉　●　♪</div></div><div><h4>Institucional</h4><a href="#">Sobre a HELMARQ</a><a href="#">Blog</a><a href="#">Seja um revendedor</a><a href="#">Trabalhe conosco</a></div><div><h4>Categorias</h4><a href="#">Lavagem</a><a href="#">Polimento</a><a href="#">Proteção</a><a href="#">Equipamentos</a></div><div><h4>Atendimento</h4><a href="#">(11) 4000-6922</a><a href="#">WhatsApp</a><a href="#">atendimento@helmarq.com.br</a><a href="#">Seg. a Sex. 8h às 18h</a></div></div><div class="container footer-bottom"><span>© 2024 HELMARQ. Todos os direitos reservados.</span><span>Formas de pagamento:　 VISA　 Mastercard　 Pix</span></div></footer>
+  <div class="toast" role="status" aria-live="polite">Produto adicionado ao carrinho</div>
+  <script src="script.js"></script>
+</body>
+</html>
